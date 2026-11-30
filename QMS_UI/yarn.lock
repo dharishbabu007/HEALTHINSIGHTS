@@ -333,7 +333,7 @@
     "@types/jsesc" "^2.5.0"
     jsesc "^3.0.2"
 
-"@babel/generator@^7.29.13", "@babel/generator@^7.29.15":
+"@babel/generator@^7.29.13", "@babel/generator@^7.29.16":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.16.tgz#10dccbde534cc9a9bdb70d93e7156049e3d1974f"
   dependencies:
@@ -343,28 +343,7 @@
     "@jridgewell/trace-mapping" "^0.3.28"
     jsesc "^3.0.2"
 
-"@babel/generator@^7.29.16":
-  version "7.29.16"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.16.tgz#10dccbde534cc9a9bdb70d93e7156049e3d1974f"
-  dependencies:
-    "@babel/parser" "^7.29.15"
-    "@babel/types" "^7.29.15"
-    "@jridgewell/gen-mapping" "^0.3.12"
-    "@jridgewell/trace-mapping" "^0.3.28"
-    jsesc "^3.0.2"
-
-"@babel/generator@^8.0.0", "@babel/generator@^8.1.0", "@babel/generator@^8.1.3":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.4.tgz#ced6051041e8d8f0373748ba85fc107e5d11f73c"
-  dependencies:
-    "@babel/parser" "^8.1.3"
-    "@babel/types" "^8.1.3"
-    "@jridgewell/gen-mapping" "0.4.0-beta.0"
-    "@jridgewell/trace-mapping" "^0.3.31"
-    "@types/jsesc" "^2.5.0"
-    jsesc "^3.0.2"
-
-"@babel/generator@^8.1.4":
+"@babel/generator@^8.0.0", "@babel/generator@^8.1.0", "@babel/generator@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.4.tgz#ced6051041e8d8f0373748ba85fc107e5d11f73c"
   dependencies:
@@ -1069,19 +1048,7 @@
     "@babel/parser" "^8.1.2"
     "@babel/types" "^8.1.2"
 
-"@babel/traverse@^7.29.13", "@babel/traverse@^7.29.7":
-  version "7.29.15"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.15.tgz#244572b939ceff7cae12f2a17fd76a2d89f4201c"
-  dependencies:
-    "@babel/code-frame" "^7.29.7"
-    "@babel/generator" "^7.29.15"
-    "@babel/helper-globals" "^7.29.7"
-    "@babel/parser" "^7.29.15"
-    "@babel/template" "^7.29.7"
-    "@babel/types" "^7.29.15"
-    debug "^4.3.1"
-
-"@babel/traverse@^7.29.16":
+"@babel/traverse@^7.29.13", "@babel/traverse@^7.29.16", "@babel/traverse@^7.29.7":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.16.tgz#94e261eee90b23a3e1e2e0ab8383ec5814a88b0e"
   dependencies:
@@ -1093,19 +1060,7 @@
     "@babel/types" "^7.29.15"
     debug "^4.3.1"
 
-"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.10", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.2", "@babel/traverse@^8.1.3":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.3.tgz#8bb5ee364dbec6e9d99051a97ec1e2a7e19d6e50"
-  dependencies:
-    "@babel/code-frame" "^8.0.6"
-    "@babel/generator" "^8.1.3"
-    "@babel/helper-globals" "^8.0.6"
-    "@babel/parser" "^8.1.3"
-    "@babel/template" "^8.1.2"
-    "@babel/types" "^8.1.3"
-    obug "^3.0.0"
-
-"@babel/traverse@^8.1.4":
+"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.10", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.2", "@babel/traverse@^8.1.3", "@babel/traverse@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.4.tgz#f1bdcc141f4ff329a2596849c1ac17373d9fc975"
   dependencies:
