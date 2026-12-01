@@ -381,15 +381,15 @@
     verkit "^0.5.0"
 
 "@babel/helper-create-class-features-plugin@^8.0.1", "@babel/helper-create-class-features-plugin@^8.0.10":
-  version "8.0.10"
-  resolved "https://registry.yarnpkg.com/@babel/helper-create-class-features-plugin/-/helper-create-class-features-plugin-8.0.10.tgz#c9121e53cecbddbdf7da2c28d01e524ba253a389"
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/helper-create-class-features-plugin/-/helper-create-class-features-plugin-8.1.4.tgz#a7a792d70fa393ee2e604046ce73c8b45e728e87"
   dependencies:
     "@babel/helper-annotate-as-pure" "^8.0.0"
-    "@babel/helper-member-expression-to-functions" "^8.0.5"
+    "@babel/helper-member-expression-to-functions" "^8.1.2"
     "@babel/helper-optimise-call-expression" "^8.0.0"
-    "@babel/helper-replace-supers" "^8.0.1"
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.0.0"
-    "@babel/traverse" "^8.0.10"
+    "@babel/helper-replace-supers" "^8.1.4"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
+    "@babel/traverse" "^8.1.4"
     verkit "^0.5.0"
 
 "@babel/helper-create-regexp-features-plugin@^8.0.1":
@@ -416,7 +416,7 @@
   version "8.0.6"
   resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.0.6.tgz#198c218ccff8a99093d620abf66328ec80d234cd"
 
-"@babel/helper-member-expression-to-functions@^8.0.5", "@babel/helper-member-expression-to-functions@^8.1.2":
+"@babel/helper-member-expression-to-functions@^8.1.2":
   version "8.1.2"
   resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.2.tgz#7a8251480394b30877d706ce373df8c32e4c6c0c"
   dependencies:
@@ -1060,7 +1060,7 @@
     "@babel/types" "^7.29.15"
     debug "^4.3.1"
 
-"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.10", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.2", "@babel/traverse@^8.1.4":
+"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.2", "@babel/traverse@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.4.tgz#f1bdcc141f4ff329a2596849c1ac17373d9fc975"
   dependencies:
