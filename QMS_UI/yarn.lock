@@ -755,10 +755,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-modules-amd@^8.0.1":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-amd/-/plugin-transform-modules-amd-8.1.2.tgz#02c4ec02a7421a0414ef0cf09485135340b79020"
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-amd/-/plugin-transform-modules-amd-8.1.4.tgz#9a68def46050e76279c87b0718b9e4826aebf958"
   dependencies:
-    "@babel/helper-module-transforms" "^8.1.2"
+    "@babel/helper-module-transforms" "^8.1.4"
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-modules-commonjs@^8.0.1":
