@@ -446,7 +446,7 @@
     "@babel/helper-validator-identifier" "^7.29.7"
     "@babel/traverse" "^7.29.16"
 
-"@babel/helper-module-transforms@^8.1.2", "@babel/helper-module-transforms@^8.1.3":
+"@babel/helper-module-transforms@^8.1.2", "@babel/helper-module-transforms@^8.1.3", "@babel/helper-module-transforms@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/helper-module-transforms/-/helper-module-transforms-8.1.4.tgz#7116ff186eb521a35baa5c7a5c9a04efdc42b7ed"
   dependencies:
@@ -761,10 +761,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-modules-systemjs@^8.0.1":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-systemjs/-/plugin-transform-modules-systemjs-8.1.3.tgz#4db2f7237678afd0bbbef954c88ee6c4d8bc1225"
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-systemjs/-/plugin-transform-modules-systemjs-8.1.4.tgz#fa826b96b81826c677d6f7270088d506a5530864"
   dependencies:
-    "@babel/helper-module-transforms" "^8.1.3"
+    "@babel/helper-module-transforms" "^8.1.4"
     "@babel/helper-plugin-utils" "^8.0.1"
     "@babel/helper-validator-identifier" "^8.0.6"
 
