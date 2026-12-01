@@ -416,7 +416,7 @@
   version "8.0.6"
   resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.0.6.tgz#198c218ccff8a99093d620abf66328ec80d234cd"
 
-"@babel/helper-member-expression-to-functions@^8.0.0", "@babel/helper-member-expression-to-functions@^8.0.5":
+"@babel/helper-member-expression-to-functions@^8.0.0", "@babel/helper-member-expression-to-functions@^8.0.5", "@babel/helper-member-expression-to-functions@^8.1.2":
   version "8.1.2"
   resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.2.tgz#7a8251480394b30877d706ce373df8c32e4c6c0c"
   dependencies:
@@ -479,6 +479,14 @@
     "@babel/helper-member-expression-to-functions" "^8.0.0"
     "@babel/helper-optimise-call-expression" "^8.0.0"
     "@babel/traverse" "^8.0.0"
+
+"@babel/helper-replace-supers@^8.1.4":
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/helper-replace-supers/-/helper-replace-supers-8.1.4.tgz#cc5b524bc8e98f621ffc5cc2aa1d1b3fe5d934be"
+  dependencies:
+    "@babel/helper-member-expression-to-functions" "^8.1.2"
+    "@babel/helper-optimise-call-expression" "^8.0.0"
+    "@babel/traverse" "^8.1.4"
 
 "@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
   version "8.1.0"
@@ -639,15 +647,15 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-classes@^8.0.5":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-classes/-/plugin-transform-classes-8.1.0.tgz#4177f04429805bd6aa43d725ebb85ed3280f710c"
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-classes/-/plugin-transform-classes-8.1.4.tgz#f9b4f84786cd89fa6af8edd08df0f254b81eace7"
   dependencies:
     "@babel/helper-annotate-as-pure" "^8.0.0"
     "@babel/helper-compilation-targets" "^8.0.7"
     "@babel/helper-globals" "^8.0.6"
     "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-replace-supers" "^8.0.1"
-    "@babel/traverse" "^8.1.0"
+    "@babel/helper-replace-supers" "^8.1.4"
+    "@babel/traverse" "^8.1.4"
 
 "@babel/plugin-transform-computed-properties@^8.0.1":
   version "8.1.3"
