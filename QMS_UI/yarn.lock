@@ -303,18 +303,18 @@
     verkit "^0.5.0"
 
 "@babel/core@^7.23.9":
-  version "7.29.13"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.13.tgz#dcfa718e09c1bde8531b72b6d0d1830481397b1d"
+  version "7.29.16"
+  resolved "https://registry.yarnpkg.com/@babel/core/-/core-7.29.16.tgz#f1ed5b7ddcfadfb91e86f957defc465fecdbda15"
   dependencies:
     "@babel/code-frame" "^7.29.7"
-    "@babel/generator" "^7.29.13"
+    "@babel/generator" "^7.29.16"
     "@babel/helper-compilation-targets" "^7.29.13"
-    "@babel/helper-module-transforms" "^7.29.13"
-    "@babel/helpers" "^7.29.13"
-    "@babel/parser" "^7.29.13"
+    "@babel/helper-module-transforms" "^7.29.16"
+    "@babel/helpers" "^7.29.16"
+    "@babel/parser" "^7.29.15"
     "@babel/template" "^7.29.7"
-    "@babel/traverse" "^7.29.13"
-    "@babel/types" "^7.29.11"
+    "@babel/traverse" "^7.29.16"
+    "@babel/types" "^7.29.15"
     "@jridgewell/remapping" "^2.3.5"
     convert-source-map "^2.0.0"
     debug "^4.1.0"
@@ -333,7 +333,7 @@
     "@types/jsesc" "^2.5.0"
     jsesc "^3.0.2"
 
-"@babel/generator@^7.29.13", "@babel/generator@^7.29.16":
+"@babel/generator@^7.29.16":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.16.tgz#10dccbde534cc9a9bdb70d93e7156049e3d1974f"
   dependencies:
@@ -438,7 +438,7 @@
     "@babel/traverse" "^8.0.0"
     "@babel/types" "^8.0.0"
 
-"@babel/helper-module-transforms@^7.29.13":
+"@babel/helper-module-transforms@^7.29.16":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/helper-module-transforms/-/helper-module-transforms-7.29.16.tgz#257e04ef34d3911534093c8d9d523e20307bb0db"
   dependencies:
@@ -525,7 +525,7 @@
     "@babel/traverse" "^8.1.3"
     "@babel/types" "^8.1.3"
 
-"@babel/helpers@^7.29.13":
+"@babel/helpers@^7.29.16":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-7.29.16.tgz#f97b9fce60fabdea58f328cf84b3209ad06c69d2"
   dependencies:
@@ -539,7 +539,7 @@
     "@babel/template" "^8.1.2"
     "@babel/types" "^8.1.3"
 
-"@babel/parser@^7.23.9", "@babel/parser@^7.29.13", "@babel/parser@^7.29.15", "@babel/parser@^7.29.7":
+"@babel/parser@^7.23.9", "@babel/parser@^7.29.15", "@babel/parser@^7.29.7":
   version "7.29.15"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.15.tgz#2e2bcf6e51bfc99e1a00417f0a122ba27a441dba"
   dependencies:
@@ -1048,7 +1048,7 @@
     "@babel/parser" "^8.1.2"
     "@babel/types" "^8.1.2"
 
-"@babel/traverse@^7.29.13", "@babel/traverse@^7.29.16", "@babel/traverse@^7.29.7":
+"@babel/traverse@^7.29.16", "@babel/traverse@^7.29.7":
   version "7.29.16"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.29.16.tgz#94e261eee90b23a3e1e2e0ab8383ec5814a88b0e"
   dependencies:
@@ -1072,7 +1072,7 @@
     "@babel/types" "^8.1.3"
     obug "^3.0.0"
 
-"@babel/types@^7.24.7", "@babel/types@^7.29.11", "@babel/types@^7.29.15", "@babel/types@^7.29.7":
+"@babel/types@^7.24.7", "@babel/types@^7.29.15", "@babel/types@^7.29.7":
   version "7.29.15"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.15.tgz#92f0fa3501405b132ac7a5acd064052e8a455f09"
   dependencies:
