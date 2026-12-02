@@ -823,11 +823,11 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-optional-chaining@^8.0.1", "@babel/plugin-transform-optional-chaining@^8.0.5":
-  version "8.0.5"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-optional-chaining/-/plugin-transform-optional-chaining-8.0.5.tgz#a41a15e4d973b64cde05d9c08de9804e777d8fc4"
+  version "8.1.4"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-optional-chaining/-/plugin-transform-optional-chaining-8.1.4.tgz#b0458e96530d30213308cff01ec3f3e2e372a622"
   dependencies:
     "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.0.0"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
 
 "@babel/plugin-transform-parameters@^8.0.1", "@babel/plugin-transform-parameters@^8.0.5":
   version "8.0.5"
