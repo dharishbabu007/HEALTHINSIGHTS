@@ -237,15 +237,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@babel/code-frame@^7.0.0":
-  version "7.29.7"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.7.tgz#f2fbbfea87c44a21590ec515b778b2c26d8866e7"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.29.7"
-    js-tokens "^4.0.0"
-    picocolors "^1.1.1"
-
-"@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.17.tgz#3a627119ecce63a24a9c2aca5eec7255365bbfed"
   dependencies:
@@ -253,14 +245,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6":
-  version "8.0.6"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.0.6.tgz#5247d36cef9fd187dd4d84a0ba659fa29341616c"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.0.6"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.5":
+"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.5.tgz#3e6c76e7028f796dc57648e07309a93a228f8086"
   dependencies:
