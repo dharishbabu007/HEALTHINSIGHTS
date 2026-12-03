@@ -562,25 +562,13 @@
     "@babel/template" "^8.1.2"
     "@babel/types" "^8.1.3"
 
-"@babel/parser@^7.23.9":
-  version "7.29.15"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.15.tgz#2e2bcf6e51bfc99e1a00417f0a122ba27a441dba"
-  dependencies:
-    "@babel/types" "^7.29.15"
-
-"@babel/parser@^7.29.17":
+"@babel/parser@^7.23.9", "@babel/parser@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.17.tgz#23f02b48c533879bf26a076bdca9a6520d754468"
   dependencies:
     "@babel/types" "^7.29.17"
 
-"@babel/parser@^8.0.0", "@babel/parser@^8.1.0", "@babel/parser@^8.1.3":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.3.tgz#976889f256041875e61a813bce343893a7aff179"
-  dependencies:
-    "@babel/types" "^8.1.3"
-
-"@babel/parser@^8.1.5":
+"@babel/parser@^8.0.0", "@babel/parser@^8.1.0", "@babel/parser@^8.1.3", "@babel/parser@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.5.tgz#6e7e95590dc1241853ebde782b64000a1043b812"
   dependencies:
@@ -1099,7 +1087,7 @@
     "@babel/types" "^8.1.3"
     obug "^3.0.0"
 
-"@babel/types@^7.24.7", "@babel/types@^7.29.15":
+"@babel/types@^7.24.7":
   version "7.29.15"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.15.tgz#92f0fa3501405b132ac7a5acd064052e8a455f09"
   dependencies:
