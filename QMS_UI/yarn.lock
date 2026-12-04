@@ -5375,9 +5375,9 @@ powershell-utils@^0.2.0, powershell-utils@^0.2.1:
   version "0.2.1"
   resolved "https://registry.yarnpkg.com/powershell-utils/-/powershell-utils-0.2.1.tgz#0853016f5b3c12d52b9571c8fe8059677d9ddbe2"
 
-primeicons@^8.0.2:
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/primeicons/-/primeicons-8.0.2.tgz#2bdcc8a9679791e7dd20b65c2c32121cd1aa5b38"
+primeicons@^8.1.0:
+  version "8.1.0"
+  resolved "https://registry.yarnpkg.com/primeicons/-/primeicons-8.1.0.tgz#94cfb18f529564140bf890183139981ab0359429"
 
 primeng@^17.18.14:
   version "17.18.14"
