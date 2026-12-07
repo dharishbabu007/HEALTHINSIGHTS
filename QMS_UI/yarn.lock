@@ -3389,8 +3389,8 @@ css-selector-tokenizer@^0.7.1:
     fastparse "^1.1.2"
 
 css-what@^8.0.0:
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/css-what/-/css-what-8.0.0.tgz#237889d60c4afef4736892f39e133ab4c8c21f0c"
+  version "8.1.0"
+  resolved "https://registry.yarnpkg.com/css-what/-/css-what-8.1.0.tgz#375bd359f9210646abc778dded43e5e15deaee3e"
 
 cssauron@^1.4.0:
   version "1.4.0"
