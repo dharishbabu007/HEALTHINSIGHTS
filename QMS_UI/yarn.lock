@@ -475,6 +475,13 @@
     "@babel/traverse" "^8.0.0"
     "@babel/types" "^8.0.0"
 
+"@babel/helper-module-imports@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-module-imports/-/helper-module-imports-8.1.5.tgz#21a051ee258b52140a523c8de6b9c0bab63fbd7d"
+  dependencies:
+    "@babel/traverse" "^8.1.5"
+    "@babel/types" "^8.1.5"
+
 "@babel/helper-module-transforms@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/helper-module-transforms/-/helper-module-transforms-7.29.17.tgz#e62c88ee147e922cad19a9deca2df4e0c2208221"
@@ -483,13 +490,21 @@
     "@babel/helper-validator-identifier" "^7.29.17"
     "@babel/traverse" "^7.29.17"
 
-"@babel/helper-module-transforms@^8.1.2", "@babel/helper-module-transforms@^8.1.4":
+"@babel/helper-module-transforms@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/helper-module-transforms/-/helper-module-transforms-8.1.4.tgz#7116ff186eb521a35baa5c7a5c9a04efdc42b7ed"
   dependencies:
     "@babel/helper-module-imports" "^8.0.0"
     "@babel/helper-validator-identifier" "^8.0.6"
     "@babel/traverse" "^8.1.4"
+
+"@babel/helper-module-transforms@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-module-transforms/-/helper-module-transforms-8.1.5.tgz#e25eb2ddd2f5cfd01cd611090cfe565b9c4217c3"
+  dependencies:
+    "@babel/helper-module-imports" "^8.1.5"
+    "@babel/helper-validator-identifier" "^8.1.5"
+    "@babel/traverse" "^8.1.5"
 
 "@babel/helper-optimise-call-expression@^8.0.0":
   version "8.0.0"
@@ -837,11 +852,11 @@
     "@babel/helper-validator-identifier" "^8.0.6"
 
 "@babel/plugin-transform-modules-umd@^8.0.1":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-umd/-/plugin-transform-modules-umd-8.1.2.tgz#72522b0d335c6a779761ab0826bfadb2c04b3c26"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-modules-umd/-/plugin-transform-modules-umd-8.1.5.tgz#b04ed8bb8174d74e195a1d7ae7618693638485df"
   dependencies:
-    "@babel/helper-module-transforms" "^8.1.2"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-module-transforms" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-named-capturing-groups-regex@^8.0.1":
   version "8.0.1"
