@@ -464,6 +464,10 @@
   version "8.0.1"
   resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-8.0.1.tgz#d1c9d8ae225902c597deac8c79ace4227feac8af"
 
+"@babel/helper-plugin-utils@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-8.1.5.tgz#b42e1fc95a304110623164f8fc90b1f8c98938b6"
+
 "@babel/helper-remap-async-to-generator@^8.0.1":
   version "8.0.1"
   resolved "https://registry.yarnpkg.com/@babel/helper-remap-async-to-generator/-/helper-remap-async-to-generator-8.0.1.tgz#e6d370bd0e274eb7a0ef486d5a7e1eb3158ec2df"
@@ -613,10 +617,10 @@
     "@babel/helper-remap-async-to-generator" "^8.0.1"
 
 "@babel/plugin-transform-block-scoped-functions@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-block-scoped-functions/-/plugin-transform-block-scoped-functions-8.0.1.tgz#b6cb56ca893d988a283e901db929513beeaf5ab6"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-block-scoped-functions/-/plugin-transform-block-scoped-functions-8.1.5.tgz#edcc96a8075f72d1fb83c07faf470e081788153f"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-block-scoping@^8.0.7":
   version "8.1.4"
