@@ -676,6 +676,12 @@
   dependencies:
     "@babel/helper-plugin-utils" "^8.0.1"
 
+"@babel/plugin-transform-destructuring@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-destructuring/-/plugin-transform-destructuring-8.1.5.tgz#5a01131b2a25614e8adab3045bff197e736dfa2c"
+  dependencies:
+    "@babel/helper-plugin-utils" "^8.1.5"
+
 "@babel/plugin-transform-dotall-regex@^8.0.1":
   version "8.0.1"
   resolved "https://registry.yarnpkg.com/@babel/plugin-transform-dotall-regex/-/plugin-transform-dotall-regex-8.0.1.tgz#b5efe76552b8adaed4f2fc7fdefe564ca1029979"
@@ -703,11 +709,11 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-explicit-resource-management@^8.0.5":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-explicit-resource-management/-/plugin-transform-explicit-resource-management-8.1.3.tgz#2a106939da54fd36ef92c2db842687e620b2a472"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-explicit-resource-management/-/plugin-transform-explicit-resource-management-8.1.5.tgz#38fc3edc26247b16b008f5445b94ee216dad15d8"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/plugin-transform-destructuring" "^8.0.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/plugin-transform-destructuring" "^8.1.5"
 
 "@babel/plugin-transform-exponentiation-operator@^8.0.1":
   version "8.1.2"
