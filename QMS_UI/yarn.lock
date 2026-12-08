@@ -550,14 +550,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
-  dependencies:
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   dependencies:
@@ -940,10 +933,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-regenerator@^8.0.6":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regenerator/-/plugin-transform-regenerator-8.1.4.tgz#cb81a6a786759eb9b2ae8462bd074924e576e9ff"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regenerator/-/plugin-transform-regenerator-8.1.5.tgz#bbc067e5aadf656d13dfdba2d4f7e6097c5c2a3a"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-regexp-modifiers@^8.0.1":
   version "8.0.1"
