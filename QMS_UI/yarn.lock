@@ -550,14 +550,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
-  dependencies:
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   dependencies:
@@ -727,10 +720,10 @@
     "@babel/traverse" "^8.1.4"
 
 "@babel/plugin-transform-computed-properties@^8.0.1":
-  version "8.1.3"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-computed-properties/-/plugin-transform-computed-properties-8.1.3.tgz#0fc43cb578e2390b42c18a946fe46394de7b6164"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-computed-properties/-/plugin-transform-computed-properties-8.1.5.tgz#ec043387f7258ba562d8c2b66d0508512da5fee5"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-destructuring@^8.0.1", "@babel/plugin-transform-destructuring@^8.0.5":
   version "8.0.5"
