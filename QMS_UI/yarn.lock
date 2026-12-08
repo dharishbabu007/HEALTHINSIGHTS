@@ -429,6 +429,14 @@
     regexpu-core "^6.5.4"
     verkit "^0.5.0"
 
+"@babel/helper-create-regexp-features-plugin@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-create-regexp-features-plugin/-/helper-create-regexp-features-plugin-8.1.5.tgz#ace3a6b6fd57c579bdb02567db6b3b87ca96c239"
+  dependencies:
+    "@babel/helper-annotate-as-pure" "^8.1.5"
+    regexpu-core "^6.5.4"
+    verkit "^0.5.0"
+
 "@babel/helper-define-polyfill-provider@^1.0.0":
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/@babel/helper-define-polyfill-provider/-/helper-define-polyfill-provider-1.0.0.tgz#f88af5f058a456f05d87148b3a0357220c3d3042"
@@ -550,14 +558,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
-  dependencies:
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   dependencies:
@@ -1003,11 +1004,11 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-unicode-property-regex@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-property-regex/-/plugin-transform-unicode-property-regex-8.0.1.tgz#34b6f42e285c8014f9c7995c05b9db0d1dcf9084"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-property-regex/-/plugin-transform-unicode-property-regex-8.1.5.tgz#46bf74edde3ed85d6741515d27bfad0b7053ca7b"
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^8.0.1"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-create-regexp-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-unicode-regex@^8.0.1":
   version "8.0.1"
