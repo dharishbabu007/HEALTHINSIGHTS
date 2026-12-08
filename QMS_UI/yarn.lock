@@ -550,14 +550,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
-  dependencies:
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   dependencies:
@@ -953,10 +946,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-reserved-words@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-reserved-words/-/plugin-transform-reserved-words-8.0.1.tgz#c23277978e7fe9cbbd35041a87297fb6137e903a"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-reserved-words/-/plugin-transform-reserved-words-8.1.5.tgz#c0822d657561c9a8c1d8cef87035c3ac520a4705"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-runtime@8.0.6":
   version "8.0.6"
