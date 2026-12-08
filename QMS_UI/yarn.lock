@@ -397,7 +397,7 @@
     flru "1.0.2"
     verkit "^0.5.0"
 
-"@babel/helper-create-class-features-plugin@^8.0.10", "@babel/helper-create-class-features-plugin@^8.1.4":
+"@babel/helper-create-class-features-plugin@^8.0.10":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/helper-create-class-features-plugin/-/helper-create-class-features-plugin-8.1.4.tgz#a7a792d70fa393ee2e604046ce73c8b45e728e87"
   dependencies:
@@ -934,12 +934,12 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-private-property-in-object@^8.0.5":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-private-property-in-object/-/plugin-transform-private-property-in-object-8.1.4.tgz#3287a93cd58d64d381e1b9178cd9bb99fdd79c80"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-private-property-in-object/-/plugin-transform-private-property-in-object-8.1.5.tgz#eb97790f829a19bdd8f1f41c8841875e52449187"
   dependencies:
-    "@babel/helper-annotate-as-pure" "^8.0.0"
-    "@babel/helper-create-class-features-plugin" "^8.1.4"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-annotate-as-pure" "^8.1.5"
+    "@babel/helper-create-class-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-property-literals@^8.0.1":
   version "8.0.1"
