@@ -550,14 +550,7 @@
     "@babel/helper-optimise-call-expression" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
-  dependencies:
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
+"@babel/helper-skip-transparent-expression-wrappers@^8.0.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.0", "@babel/helper-skip-transparent-expression-wrappers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.5.tgz#3dae503a98d17917f0b35daf1a053a043d214a68"
   dependencies:
@@ -979,10 +972,10 @@
     "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
 
 "@babel/plugin-transform-sticky-regex@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-sticky-regex/-/plugin-transform-sticky-regex-8.0.1.tgz#a79d88359be27fcb2579d1a2a34ce6ebf09d4efb"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-sticky-regex/-/plugin-transform-sticky-regex-8.1.5.tgz#847d1bcb10bf2cf68cd515a47b1868bfbdddc07b"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-template-literals@^8.0.1":
   version "8.0.1"
