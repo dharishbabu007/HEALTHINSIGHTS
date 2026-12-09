@@ -441,14 +441,6 @@
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.1.5.tgz#f2bbc4df039dabb94a39e168f8b0ff2de483a1e1"
 
-"@babel/helper-member-expression-to-functions@^8.1.2":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.2.tgz#7a8251480394b30877d706ce373df8c32e4c6c0c"
-  dependencies:
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
-    "@babel/traverse" "^8.1.2"
-    "@babel/types" "^8.1.2"
-
 "@babel/helper-member-expression-to-functions@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.5.tgz#a1e943870a7e6ce2a282a65724f8d0f6ae3f947c"
@@ -510,23 +502,13 @@
     "@babel/helper-validator-identifier" "^8.1.5"
     "@babel/traverse" "^8.1.5"
 
-"@babel/helper-optimise-call-expression@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/@babel/helper-optimise-call-expression/-/helper-optimise-call-expression-8.0.0.tgz#dc1118493494fbfc3bb24b490550673908a99b6c"
-  dependencies:
-    "@babel/types" "^8.0.0"
-
 "@babel/helper-optimise-call-expression@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-optimise-call-expression/-/helper-optimise-call-expression-8.1.5.tgz#17c5e56c0a41cf4a6440f52c12eeb36a09d7f948"
   dependencies:
     "@babel/types" "^8.1.5"
 
-"@babel/helper-plugin-utils@^8.0.0", "@babel/helper-plugin-utils@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-8.0.1.tgz#d1c9d8ae225902c597deac8c79ace4227feac8af"
-
-"@babel/helper-plugin-utils@^8.1.5":
+"@babel/helper-plugin-utils@^8.0.0", "@babel/helper-plugin-utils@^8.0.1", "@babel/helper-plugin-utils@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-8.1.5.tgz#b42e1fc95a304110623164f8fc90b1f8c98938b6"
 
@@ -1137,7 +1119,7 @@
     "@babel/types" "^7.29.17"
     debug "^4.3.1"
 
-"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.2", "@babel/traverse@^8.1.4":
+"@babel/traverse@^8.0.0", "@babel/traverse@^8.0.6", "@babel/traverse@^8.1.0", "@babel/traverse@^8.1.4":
   version "8.1.4"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.4.tgz#f1bdcc141f4ff329a2596849c1ac17373d9fc975"
   dependencies:
@@ -1180,7 +1162,7 @@
     "@babel/helper-string-parser" "^7.29.17"
     "@babel/helper-validator-identifier" "^7.29.17"
 
-"@babel/types@^8.0.0", "@babel/types@^8.1.0", "@babel/types@^8.1.2", "@babel/types@^8.1.3", "@babel/types@^8.1.5":
+"@babel/types@^8.0.0", "@babel/types@^8.1.0", "@babel/types@^8.1.3", "@babel/types@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-8.1.5.tgz#bff20590c5dfa0d9b848af7bb06c1658a597b243"
   dependencies:
