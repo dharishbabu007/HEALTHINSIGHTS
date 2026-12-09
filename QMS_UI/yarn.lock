@@ -1425,8 +1425,8 @@
     "@inquirer/type" "4.3.1"
 
 "@inquirer/external-editor@^3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@inquirer/external-editor/-/external-editor-3.1.1.tgz#d7ace8124437e34ca4167c5b4136f5159b1c62f4"
+  version "3.1.2"
+  resolved "https://registry.yarnpkg.com/@inquirer/external-editor/-/external-editor-3.1.2.tgz#1f8eade1e17438e0a306214d90d5a0fe198304e8"
   dependencies:
     chardet "^2.1.1"
     iconv-lite "^0.7.2"
