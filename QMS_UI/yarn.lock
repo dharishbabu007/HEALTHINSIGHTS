@@ -1018,11 +1018,11 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-unicode-regex@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-regex/-/plugin-transform-unicode-regex-8.0.1.tgz#1501bafc88bad29cd8bac954f47fb1ee44f63599"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-regex/-/plugin-transform-unicode-regex-8.1.5.tgz#af84b15180bb7a8b9e02426800673dbaaa97d564"
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^8.0.1"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-create-regexp-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-unicode-sets-regex@^8.0.1":
   version "8.0.1"
