@@ -542,15 +542,7 @@
     "@babel/helper-wrap-function" "^8.0.0"
     "@babel/traverse" "^8.0.0"
 
-"@babel/helper-replace-supers@^8.0.1", "@babel/helper-replace-supers@^8.1.4":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/helper-replace-supers/-/helper-replace-supers-8.1.4.tgz#cc5b524bc8e98f621ffc5cc2aa1d1b3fe5d934be"
-  dependencies:
-    "@babel/helper-member-expression-to-functions" "^8.1.2"
-    "@babel/helper-optimise-call-expression" "^8.0.0"
-    "@babel/traverse" "^8.1.4"
-
-"@babel/helper-replace-supers@^8.1.5":
+"@babel/helper-replace-supers@^8.0.1", "@babel/helper-replace-supers@^8.1.4", "@babel/helper-replace-supers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-replace-supers/-/helper-replace-supers-8.1.5.tgz#3753edac28642474bc3cacb3d50a2ead9ae7c9ea"
   dependencies:
