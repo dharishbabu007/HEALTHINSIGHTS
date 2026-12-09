@@ -636,10 +636,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression/-/plugin-bugfix-safari-id-destructuring-collision-in-function-expression-8.0.1.tgz#6bbbeb0857110b969ea378cfbb0ed367573a5d11"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression/-/plugin-bugfix-safari-id-destructuring-collision-in-function-expression-8.1.5.tgz#e54b04b6e57e1c668e81f549065f190542688ad7"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array@^8.0.6":
   version "8.0.6"
