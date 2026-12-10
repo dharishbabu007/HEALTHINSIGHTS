@@ -397,7 +397,7 @@
     flru "1.0.2"
     verkit "^0.5.0"
 
-"@babel/helper-create-class-features-plugin@^8.0.10", "@babel/helper-create-class-features-plugin@^8.1.5":
+"@babel/helper-create-class-features-plugin@^8.1.5":
   version "8.1.6"
   resolved "https://registry.yarnpkg.com/@babel/helper-create-class-features-plugin/-/helper-create-class-features-plugin-8.1.6.tgz#400879cbcf56e64ea1bc0e161b8975fee969e047"
   dependencies:
@@ -686,11 +686,11 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-class-static-block@^8.0.5":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-class-static-block/-/plugin-transform-class-static-block-8.1.2.tgz#3e2a92831dd895a44f77675a2f3f856eea57baf3"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-class-static-block/-/plugin-transform-class-static-block-8.1.5.tgz#04ceca358f835dbe0c535225e57ba827db6986df"
   dependencies:
-    "@babel/helper-create-class-features-plugin" "^8.0.10"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-create-class-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-classes@^8.0.5":
   version "8.1.4"
