@@ -618,10 +618,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-bugfix-safari-class-field-initializer-scope@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-safari-class-field-initializer-scope/-/plugin-bugfix-safari-class-field-initializer-scope-8.0.1.tgz#a50daa2342074378182c14edacae9dbc080fa39c"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-safari-class-field-initializer-scope/-/plugin-bugfix-safari-class-field-initializer-scope-8.1.5.tgz#0eec934c0a78d807fba9cc795ab9386e5b725210"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@^8.0.1":
   version "8.1.5"
