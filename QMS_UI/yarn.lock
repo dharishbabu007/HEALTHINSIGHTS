@@ -673,10 +673,10 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-block-scoping@^8.0.7":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-block-scoping/-/plugin-transform-block-scoping-8.1.4.tgz#c7b9f36285c1efb565eac93c7a6673d17051f43d"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-block-scoping/-/plugin-transform-block-scoping-8.1.5.tgz#4137eb13ebb2e80dc4badc7799a558108e5246c8"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-class-properties@^8.0.1":
   version "8.1.5"
