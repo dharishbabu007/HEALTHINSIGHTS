@@ -520,7 +520,7 @@
     "@babel/helper-wrap-function" "^8.0.0"
     "@babel/traverse" "^8.0.0"
 
-"@babel/helper-replace-supers@^8.0.1", "@babel/helper-replace-supers@^8.1.4", "@babel/helper-replace-supers@^8.1.5":
+"@babel/helper-replace-supers@^8.1.4", "@babel/helper-replace-supers@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-replace-supers/-/helper-replace-supers-8.1.5.tgz#3753edac28642474bc3cacb3d50a2ead9ae7c9ea"
   dependencies:
@@ -876,11 +876,11 @@
     "@babel/plugin-transform-parameters" "^8.0.1"
 
 "@babel/plugin-transform-object-super@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-object-super/-/plugin-transform-object-super-8.0.1.tgz#342cc314b825f07d0b58e5cc114df422d1626319"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-object-super/-/plugin-transform-object-super-8.1.5.tgz#9d75b6ad54f7c288df7cc8ff864e6269dcb2d42d"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-replace-supers" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-replace-supers" "^8.1.5"
 
 "@babel/plugin-transform-optional-catch-binding@^8.0.1":
   version "8.0.1"
