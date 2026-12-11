@@ -728,11 +728,11 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-dotall-regex@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-dotall-regex/-/plugin-transform-dotall-regex-8.0.1.tgz#b5efe76552b8adaed4f2fc7fdefe564ca1029979"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-dotall-regex/-/plugin-transform-dotall-regex-8.1.5.tgz#d9d1b8ef6b866dabc8bf9a6126c50dceb1fb4d07"
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^8.0.1"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-create-regexp-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-duplicate-keys@^8.0.1":
   version "8.1.3"
