@@ -975,10 +975,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-unicode-escapes@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-escapes/-/plugin-transform-unicode-escapes-8.0.1.tgz#054e1c262a1b7d1e7acd0f4c8223d27582610db7"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-unicode-escapes/-/plugin-transform-unicode-escapes-8.1.5.tgz#48ab3e4531f0a1ddac56ed5d9e81c48f9e096bbc"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-unicode-property-regex@^8.0.1":
   version "8.1.5"
