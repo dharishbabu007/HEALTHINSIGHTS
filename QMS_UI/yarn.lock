@@ -1389,11 +1389,11 @@
     "@inquirer/type" "4.3.1"
 
 "@inquirer/expand@^5.2.0":
-  version "5.2.1"
-  resolved "https://registry.yarnpkg.com/@inquirer/expand/-/expand-5.2.1.tgz#eaba2a0ec44be8adaae2a861d4eb96a8eddff757"
+  version "5.2.2"
+  resolved "https://registry.yarnpkg.com/@inquirer/expand/-/expand-5.2.2.tgz#bc0da2391575593a5676734af60104f467343041"
   dependencies:
-    "@inquirer/core" "^12.1.1"
-    "@inquirer/type" "4.3.1"
+    "@inquirer/core" "^12.1.2"
+    "@inquirer/type" "4.3.2"
 
 "@inquirer/external-editor@^3.1.1":
   version "3.1.2"
