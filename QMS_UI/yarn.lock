@@ -1421,12 +1421,12 @@
     "@inquirer/type" "4.3.1"
 
 "@inquirer/password@^5.3.0":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@inquirer/password/-/password-5.3.1.tgz#171405c22e62ac68dc5c00edd2dd48b3a1617fb0"
+  version "5.3.2"
+  resolved "https://registry.yarnpkg.com/@inquirer/password/-/password-5.3.2.tgz#92485ba87ff2ce1ac346292c312bc9c0c68dc82e"
   dependencies:
-    "@inquirer/ansi" "^2.1.1"
-    "@inquirer/core" "^12.1.1"
-    "@inquirer/type" "4.3.1"
+    "@inquirer/ansi" "^2.1.2"
+    "@inquirer/core" "^12.1.2"
+    "@inquirer/type" "4.3.2"
 
 "@inquirer/prompts@8.8.0":
   version "8.8.0"
