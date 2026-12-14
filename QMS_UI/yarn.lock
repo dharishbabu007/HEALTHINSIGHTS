@@ -849,10 +849,10 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-numeric-separator@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-numeric-separator/-/plugin-transform-numeric-separator-8.0.1.tgz#6cc75019fe3ff1f4ea72221ac896bac2db6c349e"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-numeric-separator/-/plugin-transform-numeric-separator-8.1.5.tgz#f20c7a1e5d488534c462504d2092e8904fcaed03"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-object-rest-spread@^8.0.1":
   version "8.0.1"
