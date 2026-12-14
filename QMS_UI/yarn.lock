@@ -334,35 +334,24 @@
     jsesc "^3.0.2"
 
 "@babel/generator@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.17.tgz#8eadeacf2f1225c736a1da261bcb8d627ddbe7d7"
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.19.tgz#baca2dc548342dede0e61841194adb2af3c7fb37"
   dependencies:
-    "@babel/parser" "^7.29.17"
-    "@babel/types" "^7.29.17"
+    "@babel/parser" "^7.29.19"
+    "@babel/types" "^7.29.18"
     "@jridgewell/gen-mapping" "^0.3.12"
     "@jridgewell/trace-mapping" "^0.3.28"
     jsesc "^3.0.2"
 
-"@babel/generator@^8.0.0", "@babel/generator@^8.1.0":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.4.tgz#ced6051041e8d8f0373748ba85fc107e5d11f73c"
+"@babel/generator@^8.0.0", "@babel/generator@^8.1.0", "@babel/generator@^8.1.5":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.7.tgz#cc27a6786851db67628aabca9532de3a54f0ff57"
   dependencies:
-    "@babel/parser" "^8.1.3"
-    "@babel/types" "^8.1.3"
+    "@babel/parser" "^8.1.7"
+    "@babel/types" "^8.1.6"
     "@jridgewell/gen-mapping" "0.4.0-beta.0"
     "@jridgewell/trace-mapping" "^0.3.31"
-    "@types/jsesc" "^2.5.0"
-    jsesc "^3.0.2"
-
-"@babel/generator@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.5.tgz#22abc79d8ccc2a6d0678288525a51141cbbce4d3"
-  dependencies:
-    "@babel/parser" "^8.1.5"
-    "@babel/types" "^8.1.5"
-    "@jridgewell/gen-mapping" "0.4.0-beta.0"
-    "@jridgewell/trace-mapping" "^0.3.31"
-    "@types/jsesc" "^2.5.0"
+    "@types/jsesc" "^3.0.3"
     jsesc "^3.0.2"
 
 "@babel/helper-annotate-as-pure@8.0.0", "@babel/helper-annotate-as-pure@^8.0.0":
@@ -593,9 +582,21 @@
   dependencies:
     "@babel/types" "^7.29.18"
 
-"@babel/parser@^8.0.0", "@babel/parser@^8.1.0", "@babel/parser@^8.1.3", "@babel/parser@^8.1.5", "@babel/parser@^8.1.6":
+"@babel/parser@^7.29.19":
+  version "7.29.19"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
+  dependencies:
+    "@babel/types" "^7.29.18"
+
+"@babel/parser@^8.0.0", "@babel/parser@^8.1.0", "@babel/parser@^8.1.5", "@babel/parser@^8.1.6":
   version "8.1.6"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.6.tgz#615f5e927c0c5115e54f46469549daa66883d35a"
+  dependencies:
+    "@babel/types" "^8.1.6"
+
+"@babel/parser@^8.1.7":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.7.tgz#155a96403911de0bb99dadec5c3fb1c949492f25"
   dependencies:
     "@babel/types" "^8.1.6"
 
@@ -2419,6 +2420,10 @@
 "@types/jsesc@^2.5.0":
   version "2.5.1"
   resolved "https://registry.yarnpkg.com/@types/jsesc/-/jsesc-2.5.1.tgz#c34defc608ec94b68dc6a12a581b440942c6d503"
+
+"@types/jsesc@^3.0.3":
+  version "3.0.3"
+  resolved "https://registry.yarnpkg.com/@types/jsesc/-/jsesc-3.0.3.tgz#7b21f8edcdf84d28cff0d750ceaa8df4504168ac"
 
 "@types/json-schema@^7.0.15":
   version "7.0.15"
