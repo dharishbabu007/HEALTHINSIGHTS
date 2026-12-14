@@ -502,12 +502,12 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-plugin-utils/-/helper-plugin-utils-8.1.5.tgz#b42e1fc95a304110623164f8fc90b1f8c98938b6"
 
 "@babel/helper-remap-async-to-generator@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/helper-remap-async-to-generator/-/helper-remap-async-to-generator-8.0.1.tgz#e6d370bd0e274eb7a0ef486d5a7e1eb3158ec2df"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-remap-async-to-generator/-/helper-remap-async-to-generator-8.1.5.tgz#ad0e51b3d582796777a4625288c5c44bacc98a8b"
   dependencies:
-    "@babel/helper-annotate-as-pure" "^8.0.0"
-    "@babel/helper-wrap-function" "^8.0.0"
-    "@babel/traverse" "^8.0.0"
+    "@babel/helper-annotate-as-pure" "^8.1.5"
+    "@babel/helper-wrap-function" "^8.1.5"
+    "@babel/traverse" "^8.1.5"
 
 "@babel/helper-replace-supers@^8.1.4", "@babel/helper-replace-supers@^8.1.5":
   version "8.1.5"
@@ -554,7 +554,7 @@
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-8.1.5.tgz#c190f168815b173fbf7b2503a09acff220adb504"
 
-"@babel/helper-wrap-function@^8.0.0":
+"@babel/helper-wrap-function@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-wrap-function/-/helper-wrap-function-8.1.5.tgz#85353d0dc7233624b07d55ee0c3d9b36aca61c5c"
   dependencies:
