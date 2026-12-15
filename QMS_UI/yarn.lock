@@ -789,11 +789,11 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-logical-assignment-operators@^8.0.1":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-logical-assignment-operators/-/plugin-transform-logical-assignment-operators-8.1.2.tgz#84a6d7fff7ff0bba25275f29e6fc15f17013cc42"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-logical-assignment-operators/-/plugin-transform-logical-assignment-operators-8.1.5.tgz#9ec8ec2f1b4281ed4dd9fc33dfdaa202e0403692"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
 
 "@babel/plugin-transform-member-expression-literals@^8.0.1":
   version "8.0.1"
