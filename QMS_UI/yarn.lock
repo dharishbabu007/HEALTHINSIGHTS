@@ -945,10 +945,10 @@
     "@babel/helper-plugin-utils" "^8.0.1"
 
 "@babel/plugin-transform-shorthand-properties@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-shorthand-properties/-/plugin-transform-shorthand-properties-8.0.1.tgz#411778b05b0e37bcdb36d0b4c01d3991ff74631c"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-shorthand-properties/-/plugin-transform-shorthand-properties-8.1.5.tgz#18b2b3773313fbd9bc5df6351e8e6606dba7879d"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-spread@^8.0.5":
   version "8.1.3"
