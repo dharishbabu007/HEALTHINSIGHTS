@@ -718,13 +718,7 @@
   dependencies:
     "@babel/helper-plugin-utils" "^8.1.5"
 
-"@babel/plugin-transform-destructuring@^8.0.1", "@babel/plugin-transform-destructuring@^8.0.5":
-  version "8.0.5"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-destructuring/-/plugin-transform-destructuring-8.0.5.tgz#d263980eeed515e9bc5a47eabdd261fc59c74345"
-  dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-
-"@babel/plugin-transform-destructuring@^8.1.5":
+"@babel/plugin-transform-destructuring@^8.0.1", "@babel/plugin-transform-destructuring@^8.0.5", "@babel/plugin-transform-destructuring@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/plugin-transform-destructuring/-/plugin-transform-destructuring-8.1.5.tgz#5a01131b2a25614e8adab3045bff197e736dfa2c"
   dependencies:
