@@ -260,6 +260,10 @@
   version "8.0.5"
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-8.0.5.tgz#b5e933559f0830bd4d71f167a7b24cbb4b0f3fd7"
 
+"@babel/compat-data@^8.1.5":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-8.1.7.tgz#e2d5ca8930582840cfdcb2d0040df1119db662b9"
+
 "@babel/core@8.0.1":
   version "8.0.1"
   resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.0.1.tgz#dcb133d3ddcfb2b5a6558da03bf240319da0b8c8"
@@ -382,6 +386,16 @@
   dependencies:
     "@babel/compat-data" "^8.0.5"
     "@babel/helper-validator-option" "^8.0.0"
+    browserslist "^4.24.0"
+    flru "1.0.2"
+    verkit "^0.5.0"
+
+"@babel/helper-compilation-targets@^8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/helper-compilation-targets/-/helper-compilation-targets-8.1.5.tgz#225d21d69060255b919e329df8e5127b441ff625"
+  dependencies:
+    "@babel/compat-data" "^8.1.5"
+    "@babel/helper-validator-option" "^8.1.5"
     browserslist "^4.24.0"
     flru "1.0.2"
     verkit "^0.5.0"
@@ -550,7 +564,7 @@
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz#40bef710e23dfa0d90d93cdf87ea0a0be86c2529"
 
-"@babel/helper-validator-option@^8.0.0":
+"@babel/helper-validator-option@^8.0.0", "@babel/helper-validator-option@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-option/-/helper-validator-option-8.1.5.tgz#c190f168815b173fbf7b2503a09acff220adb504"
 
@@ -770,11 +784,11 @@
     "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
 
 "@babel/plugin-transform-function-name@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-function-name/-/plugin-transform-function-name-8.0.1.tgz#8ff53c20f1ae0889edb9cc66fd8fd181c79c42bd"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-function-name/-/plugin-transform-function-name-8.1.5.tgz#0f881b487ff50ad381fe8e4b33ce1d125cd2ac42"
   dependencies:
-    "@babel/helper-compilation-targets" "^8.0.0"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-compilation-targets" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-json-strings@^8.0.1":
   version "8.1.5"
