@@ -1016,11 +1016,11 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-regexp-modifiers@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regexp-modifiers/-/plugin-transform-regexp-modifiers-8.0.1.tgz#3cf3868fe3765e865320b4a0246eb7c1dc11054e"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-regexp-modifiers/-/plugin-transform-regexp-modifiers-8.1.5.tgz#2bc7780880e32b2900dc54bbb6822a6528c2941f"
   dependencies:
-    "@babel/helper-create-regexp-features-plugin" "^8.0.1"
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-create-regexp-features-plugin" "^8.1.5"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-reserved-words@^8.0.1":
   version "8.1.5"
