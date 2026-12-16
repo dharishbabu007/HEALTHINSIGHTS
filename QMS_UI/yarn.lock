@@ -252,6 +252,13 @@
     "@babel/helper-validator-identifier" "^8.1.5"
     js-tokens "^10.0.0"
 
+"@babel/code-frame@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
+  dependencies:
+    "@babel/helper-validator-identifier" "^8.1.8"
+    js-tokens "^10.0.0"
+
 "@babel/compat-data@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-7.29.17.tgz#07c7f29164002a95fc8143f2f83c16dfc5d363a0"
@@ -358,6 +365,17 @@
     "@types/jsesc" "^3.0.3"
     jsesc "^3.0.2"
 
+"@babel/generator@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.8.tgz#296584e7e16a227c24dd5c41b6c765e52f6fda4c"
+  dependencies:
+    "@babel/parser" "^8.1.8"
+    "@babel/types" "^8.1.8"
+    "@jridgewell/gen-mapping" "0.4.0-beta.0"
+    "@jridgewell/trace-mapping" "^0.3.31"
+    "@types/jsesc" "^3.0.3"
+    jsesc "^3.0.2"
+
 "@babel/helper-annotate-as-pure@8.0.0", "@babel/helper-annotate-as-pure@^8.0.0":
   version "8.0.0"
   resolved "https://registry.yarnpkg.com/@babel/helper-annotate-as-pure/-/helper-annotate-as-pure-8.0.0.tgz#e094d0ea95f319cdc399fe25ec82e4b3dddb8461"
@@ -443,6 +461,10 @@
 "@babel/helper-globals@^8.0.6", "@babel/helper-globals@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.1.5.tgz#f2bbc4df039dabb94a39e168f8b0ff2de483a1e1"
+
+"@babel/helper-globals@^8.1.7":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.1.7.tgz#c2275ea18255a740bacede43fed4cf0f62567410"
 
 "@babel/helper-member-expression-to-functions@^8.1.5":
   version "8.1.5"
@@ -538,6 +560,13 @@
     "@babel/traverse" "^8.1.5"
     "@babel/types" "^8.1.5"
 
+"@babel/helper-skip-transparent-expression-wrappers@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/helper-skip-transparent-expression-wrappers/-/helper-skip-transparent-expression-wrappers-8.1.8.tgz#4ae24010479e6613fc3ffe4bf779228c9ed71fc4"
+  dependencies:
+    "@babel/traverse" "^8.1.8"
+    "@babel/types" "^8.1.8"
+
 "@babel/helper-split-export-declaration@7.24.7":
   version "7.24.7"
   resolved "https://registry.yarnpkg.com/@babel/helper-split-export-declaration/-/helper-split-export-declaration-7.24.7.tgz#83949436890e07fa3d6873c61a96e3bbf692d856"
@@ -552,6 +581,10 @@
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-string-parser/-/helper-string-parser-8.1.5.tgz#d600d2c922d8ecf87150119b06f338ccaf42d8d3"
 
+"@babel/helper-string-parser@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/helper-string-parser/-/helper-string-parser-8.1.8.tgz#9a0c6085273f6133ee03a04b490a44c2ce78de25"
+
 "@babel/helper-validator-identifier@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz#56bfa9aac96451af5d97f6bb58740d822078f51e"
@@ -559,6 +592,10 @@
 "@babel/helper-validator-identifier@^8.0.6", "@babel/helper-validator-identifier@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.5.tgz#e0c236cd4a9b73069d2dccb7d583f971af2b290c"
+
+"@babel/helper-validator-identifier@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.8.tgz#82c3c8cd9f306d9179f078a33eac3ada10d90eab"
 
 "@babel/helper-validator-option@^7.29.17":
   version "7.29.17"
@@ -613,6 +650,12 @@
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.7.tgz#155a96403911de0bb99dadec5c3fb1c949492f25"
   dependencies:
     "@babel/types" "^8.1.6"
+
+"@babel/parser@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.8.tgz#609ea115dd597f62803da4a1a47fec93378c3a7c"
+  dependencies:
+    "@babel/types" "^8.1.8"
 
 "@babel/plugin-bugfix-firefox-class-in-computed-class-key@^8.0.1":
   version "8.0.1"
@@ -900,10 +943,11 @@
     "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
 
 "@babel/plugin-transform-parameters@^8.0.1", "@babel/plugin-transform-parameters@^8.0.5":
-  version "8.0.5"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-parameters/-/plugin-transform-parameters-8.0.5.tgz#bc1a557c4d2ff5b09bc52984320d97d470d99a2d"
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-parameters/-/plugin-transform-parameters-8.1.8.tgz#08e275bf4cc82cf73a6847e745474dd084cd15e8"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.8"
 
 "@babel/plugin-transform-private-methods@^8.0.1":
   version "8.1.5"
@@ -1134,6 +1178,18 @@
     "@babel/types" "^8.1.6"
     obug "^3.0.0"
 
+"@babel/traverse@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.8.tgz#ef1e5f0a3da9875e25a544aa837424767217b555"
+  dependencies:
+    "@babel/code-frame" "^8.1.8"
+    "@babel/generator" "^8.1.8"
+    "@babel/helper-globals" "^8.1.7"
+    "@babel/parser" "^8.1.8"
+    "@babel/template" "^8.1.5"
+    "@babel/types" "^8.1.8"
+    obug "^3.0.0"
+
 "@babel/types@^7.24.7", "@babel/types@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.17.tgz#b3b9489d437876ae8147ddaec07a3866c9cd1d35"
@@ -1161,6 +1217,13 @@
   dependencies:
     "@babel/helper-string-parser" "^8.1.5"
     "@babel/helper-validator-identifier" "^8.1.5"
+
+"@babel/types@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/types/-/types-8.1.8.tgz#82053ef9eab316fc9ae9b27e085c4de689baa427"
+  dependencies:
+    "@babel/helper-string-parser" "^8.1.8"
+    "@babel/helper-validator-identifier" "^8.1.8"
 
 "@bufbuild/protobuf@^2.5.0":
   version "2.17.0"
