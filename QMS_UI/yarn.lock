@@ -259,6 +259,13 @@
     "@babel/helper-validator-identifier" "^8.1.8"
     js-tokens "^10.0.0"
 
+"@babel/code-frame@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
+  dependencies:
+    "@babel/helper-validator-identifier" "^8.1.8"
+    js-tokens "^10.0.0"
+
 "@babel/compat-data@^7.29.17":
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-7.29.17.tgz#07c7f29164002a95fc8143f2f83c16dfc5d363a0"
@@ -805,11 +812,11 @@
     "@babel/plugin-transform-destructuring" "^8.1.5"
 
 "@babel/plugin-transform-exponentiation-operator@^8.0.1":
-  version "8.1.2"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-exponentiation-operator/-/plugin-transform-exponentiation-operator-8.1.2.tgz#d5f19f457a58e07613e6df2d13e31f533e62360d"
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-exponentiation-operator/-/plugin-transform-exponentiation-operator-8.1.8.tgz#218e885c47926e44fd5b4a04eeeb386aac1e4815"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.0"
+    "@babel/helper-plugin-utils" "^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.8"
 
 "@babel/plugin-transform-export-namespace-from@^8.0.1":
   version "8.1.5"
