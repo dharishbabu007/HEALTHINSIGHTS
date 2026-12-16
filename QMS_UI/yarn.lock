@@ -1448,12 +1448,12 @@
     "@inquirer/type" "4.3.2"
 
 "@inquirer/search@^4.4.0":
-  version "4.4.1"
-  resolved "https://registry.yarnpkg.com/@inquirer/search/-/search-4.4.1.tgz#491b4b2ac364a5e55a249bc1de997f05b1397acd"
+  version "4.4.2"
+  resolved "https://registry.yarnpkg.com/@inquirer/search/-/search-4.4.2.tgz#68afec856797b17899084aed3af228cfac8cf0e4"
   dependencies:
-    "@inquirer/core" "^12.1.1"
+    "@inquirer/core" "^12.1.2"
     "@inquirer/figures" "^2.1.1"
-    "@inquirer/type" "4.3.1"
+    "@inquirer/type" "4.3.2"
 
 "@inquirer/select@^5.3.0":
   version "5.3.1"
