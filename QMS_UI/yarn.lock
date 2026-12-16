@@ -238,18 +238,18 @@
     tslib "^2.3.0"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.17.tgz#3a627119ecce63a24a9c2aca5eec7255365bbfed"
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
   dependencies:
-    "@babel/helper-validator-identifier" "^7.29.17"
+    "@babel/helper-validator-identifier" "^7.29.20"
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
 "@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.5.tgz#3e6c76e7028f796dc57648e07309a93a228f8086"
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
   dependencies:
-    "@babel/helper-validator-identifier" "^8.1.5"
+    "@babel/helper-validator-identifier" "^8.1.8"
     js-tokens "^10.0.0"
 
 "@babel/compat-data@^7.29.17":
@@ -556,9 +556,17 @@
   version "7.29.17"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz#56bfa9aac96451af5d97f6bb58740d822078f51e"
 
+"@babel/helper-validator-identifier@^7.29.20":
+  version "7.29.20"
+  resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz#fbb7abf9d8433efa16b4c207082af32eb8a556a3"
+
 "@babel/helper-validator-identifier@^8.0.6", "@babel/helper-validator-identifier@^8.1.5":
   version "8.1.5"
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.5.tgz#e0c236cd4a9b73069d2dccb7d583f971af2b290c"
+
+"@babel/helper-validator-identifier@^8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.8.tgz#82c3c8cd9f306d9179f078a33eac3ada10d90eab"
 
 "@babel/helper-validator-option@^7.29.17":
   version "7.29.17"
