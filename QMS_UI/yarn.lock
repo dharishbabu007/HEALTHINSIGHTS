@@ -237,7 +237,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17", "@babel/code-frame@^7.29.20":
   version "7.29.20"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
   dependencies:
@@ -245,29 +245,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/code-frame@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.29.20"
-    js-tokens "^4.0.0"
-    picocolors "^1.1.1"
-
-"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
+"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5", "@babel/code-frame@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
   dependencies:
@@ -6105,9 +6083,19 @@ sass-loader@17.1.0:
   version "17.1.0"
   resolved "https://registry.yarnpkg.com/sass-loader/-/sass-loader-17.1.0.tgz#1100c176be08afd664baeecbb542aa02fd85d9c1"
 
-sass@1.108.2, sass@^1.77.8:
+sass@1.108.2:
   version "1.108.2"
   resolved "https://registry.yarnpkg.com/sass/-/sass-1.108.2.tgz#ff9c74eba53c53cf30b248fd042dda543ed909f7"
+  dependencies:
+    chokidar "^5.0.0"
+    immutable "^5.1.5"
+    source-map-js ">=0.6.2 <2.0.0"
+  optionalDependencies:
+    "@parcel/watcher" "^2.4.1"
+
+sass@^1.109.0:
+  version "1.109.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-1.109.0.tgz#e071643a0ea6f02124d73354b6e628f66029910d"
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
