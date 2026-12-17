@@ -237,7 +237,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17", "@babel/code-frame@^7.29.20":
   version "7.29.20"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
   dependencies:
@@ -245,29 +245,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/code-frame@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.29.20"
-    js-tokens "^4.0.0"
-    picocolors "^1.1.1"
-
-"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
+"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5", "@babel/code-frame@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
   dependencies:
@@ -491,21 +469,13 @@
   version "8.1.7"
   resolved "https://registry.yarnpkg.com/@babel/helper-globals/-/helper-globals-8.1.7.tgz#c2275ea18255a740bacede43fed4cf0f62567410"
 
-"@babel/helper-member-expression-to-functions@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.5.tgz#a1e943870a7e6ce2a282a65724f8d0f6ae3f947c"
+"@babel/helper-member-expression-to-functions@^8.1.5", "@babel/helper-member-expression-to-functions@^8.1.6":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.8.tgz#653d154a7ca1a2fccefa3fefb5367f6e9928a158"
   dependencies:
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
-    "@babel/traverse" "^8.1.5"
-    "@babel/types" "^8.1.5"
-
-"@babel/helper-member-expression-to-functions@^8.1.6":
-  version "8.1.6"
-  resolved "https://registry.yarnpkg.com/@babel/helper-member-expression-to-functions/-/helper-member-expression-to-functions-8.1.6.tgz#8e1ce00c2abd6ab2d44dadc28846e959474f640d"
-  dependencies:
-    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.5"
-    "@babel/traverse" "^8.1.6"
-    "@babel/types" "^8.1.6"
+    "@babel/helper-skip-transparent-expression-wrappers" "^8.1.8"
+    "@babel/traverse" "^8.1.8"
+    "@babel/types" "^8.1.8"
 
 "@babel/helper-module-imports@^7.29.17":
   version "7.29.17"
