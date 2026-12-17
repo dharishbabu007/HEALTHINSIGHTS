@@ -237,7 +237,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17", "@babel/code-frame@^7.29.20":
   version "7.29.20"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
   dependencies:
@@ -245,29 +245,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/code-frame@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.29.20"
-    js-tokens "^4.0.0"
-    picocolors "^1.1.1"
-
-"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
+"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5", "@babel/code-frame@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
   dependencies:
@@ -697,10 +675,10 @@
     "@babel/types" "^8.1.8"
 
 "@babel/plugin-bugfix-firefox-class-in-computed-class-key@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-firefox-class-in-computed-class-key/-/plugin-bugfix-firefox-class-in-computed-class-key-8.0.1.tgz#3d82bcb279dc4e121449db87db1cd6be80723394"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-firefox-class-in-computed-class-key/-/plugin-bugfix-firefox-class-in-computed-class-key-8.1.5.tgz#001ff86c9ae4dbb50157264daef3771839d99181"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-bugfix-safari-class-field-initializer-scope@^8.0.1":
   version "8.1.5"
