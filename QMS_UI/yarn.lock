@@ -663,10 +663,10 @@
     "@babel/types" "^8.1.8"
 
 "@babel/plugin-bugfix-firefox-class-in-computed-class-key@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-firefox-class-in-computed-class-key/-/plugin-bugfix-firefox-class-in-computed-class-key-8.0.1.tgz#3d82bcb279dc4e121449db87db1cd6be80723394"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-bugfix-firefox-class-in-computed-class-key/-/plugin-bugfix-firefox-class-in-computed-class-key-8.1.5.tgz#001ff86c9ae4dbb50157264daef3771839d99181"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-bugfix-safari-class-field-initializer-scope@^8.0.1":
   version "8.1.5"
