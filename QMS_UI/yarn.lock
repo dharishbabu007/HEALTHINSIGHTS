@@ -3957,8 +3957,8 @@ fast-uri@^3.0.1:
   resolved "https://registry.yarnpkg.com/fast-uri/-/fast-uri-3.1.9.tgz#f1deba822b1d6ac79da2f860e872a63470cff203"
 
 fast-wrap-ansi@^0.2.0:
-  version "0.2.2"
-  resolved "https://registry.yarnpkg.com/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz#95e952a0145bce3f59ad56e179f84c48d4072935"
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/fast-wrap-ansi/-/fast-wrap-ansi-0.2.4.tgz#7c0bf0ede69d6c8484c82e7b9598f43b12419319"
   dependencies:
     fast-string-width "^3.0.2"
 
