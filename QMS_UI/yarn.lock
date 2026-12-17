@@ -928,10 +928,10 @@
     "@babel/helper-replace-supers" "^8.1.5"
 
 "@babel/plugin-transform-optional-catch-binding@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-optional-catch-binding/-/plugin-transform-optional-catch-binding-8.0.1.tgz#59a7f643660262fb83a8a29d52068e21d2910120"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-optional-catch-binding/-/plugin-transform-optional-catch-binding-8.1.5.tgz#f45f1f26fcb88b2dc84822d6cb988e46c0e6de08"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-optional-chaining@^8.0.5":
   version "8.1.4"
