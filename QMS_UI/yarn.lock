@@ -1433,12 +1433,12 @@
     signal-exit "^4.1.0"
 
 "@inquirer/editor@^5.4.0":
-  version "5.5.0"
-  resolved "https://registry.yarnpkg.com/@inquirer/editor/-/editor-5.5.0.tgz#b88692848a236952c30ad7c9aa2a356476fa3d40"
+  version "5.5.1"
+  resolved "https://registry.yarnpkg.com/@inquirer/editor/-/editor-5.5.1.tgz#c1a17bc0da49ff30392b157ea8b3513c1d8f3639"
   dependencies:
-    "@inquirer/core" "^12.1.1"
-    "@inquirer/external-editor" "^3.1.1"
-    "@inquirer/type" "4.3.1"
+    "@inquirer/core" "^12.1.2"
+    "@inquirer/external-editor" "^3.1.2"
+    "@inquirer/type" "4.3.2"
 
 "@inquirer/expand@^5.2.0":
   version "5.2.2"
@@ -1447,7 +1447,7 @@
     "@inquirer/core" "^12.1.2"
     "@inquirer/type" "4.3.2"
 
-"@inquirer/external-editor@^3.1.1":
+"@inquirer/external-editor@^3.1.2":
   version "3.1.2"
   resolved "https://registry.yarnpkg.com/@inquirer/external-editor/-/external-editor-3.1.2.tgz#1f8eade1e17438e0a306214d90d5a0fe198304e8"
   dependencies:
