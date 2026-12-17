@@ -237,7 +237,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17":
+"@babel/code-frame@^7.0.0", "@babel/code-frame@^7.29.17", "@babel/code-frame@^7.29.20":
   version "7.29.20"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
   dependencies:
@@ -245,29 +245,7 @@
     js-tokens "^4.0.0"
     picocolors "^1.1.1"
 
-"@babel/code-frame@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-7.29.20.tgz#4be8cc520e4d0fd36015cbc0623592b5fee96dc3"
-  dependencies:
-    "@babel/helper-validator-identifier" "^7.29.20"
-    js-tokens "^4.0.0"
-    picocolors "^1.1.1"
-
-"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
-  version "8.1.8"
-  resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
-  dependencies:
-    "@babel/helper-validator-identifier" "^8.1.8"
-    js-tokens "^10.0.0"
-
-"@babel/code-frame@^8.1.8":
+"@babel/code-frame@^8.0.0", "@babel/code-frame@^8.0.6", "@babel/code-frame@^8.1.5", "@babel/code-frame@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/code-frame/-/code-frame-8.1.8.tgz#c46483742861643c140bd57f607af7c65869a074"
   dependencies:
@@ -4019,8 +3997,8 @@ fast-uri@^3.0.1:
   resolved "https://registry.yarnpkg.com/fast-uri/-/fast-uri-3.1.9.tgz#f1deba822b1d6ac79da2f860e872a63470cff203"
 
 fast-wrap-ansi@^0.2.0:
-  version "0.2.2"
-  resolved "https://registry.yarnpkg.com/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz#95e952a0145bce3f59ad56e179f84c48d4072935"
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/fast-wrap-ansi/-/fast-wrap-ansi-0.2.4.tgz#7c0bf0ede69d6c8484c82e7b9598f43b12419319"
   dependencies:
     fast-string-width "^3.0.2"
 
