@@ -962,10 +962,10 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-property-literals@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-property-literals/-/plugin-transform-property-literals-8.0.1.tgz#17b7a44301864f6b211f4d4a62f684b3db899823"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-property-literals/-/plugin-transform-property-literals-8.1.5.tgz#e310ecbccec4e14b7308d8b86a09f7f5df1b85a7"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-regenerator@^8.0.6":
   version "8.1.5"
