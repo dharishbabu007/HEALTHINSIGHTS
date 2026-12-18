@@ -1368,13 +1368,13 @@
   resolved "https://registry.yarnpkg.com/@inquirer/ansi/-/ansi-2.1.2.tgz#5920c79d68ee4d4436e5d199b4bd5c3bcdcf108e"
 
 "@inquirer/checkbox@^5.3.0":
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/@inquirer/checkbox/-/checkbox-5.3.1.tgz#1ff5a167f4030246a15939416898e33a398ac73d"
+  version "5.3.2"
+  resolved "https://registry.yarnpkg.com/@inquirer/checkbox/-/checkbox-5.3.2.tgz#461863d9a2a2c7479d84ce5e9dd43d79cd634ac8"
   dependencies:
-    "@inquirer/ansi" "^2.1.1"
-    "@inquirer/core" "^12.1.1"
+    "@inquirer/ansi" "^2.1.2"
+    "@inquirer/core" "^12.1.2"
     "@inquirer/figures" "^2.1.1"
-    "@inquirer/type" "4.3.1"
+    "@inquirer/type" "4.3.2"
 
 "@inquirer/confirm@6.4.0":
   version "6.4.0"
