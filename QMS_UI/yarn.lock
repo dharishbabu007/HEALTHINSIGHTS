@@ -1013,10 +1013,10 @@
     "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-template-literals@^8.0.1":
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-template-literals/-/plugin-transform-template-literals-8.0.1.tgz#9df1a9211f69833bf8329b1fc1ca0b4e7eb14544"
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/plugin-transform-template-literals/-/plugin-transform-template-literals-8.1.5.tgz#b9a89f229b314314e1799bc915bc17abe73fe482"
   dependencies:
-    "@babel/helper-plugin-utils" "^8.0.1"
+    "@babel/helper-plugin-utils" "^8.1.5"
 
 "@babel/plugin-transform-typeof-symbol@^8.0.1":
   version "8.1.5"
